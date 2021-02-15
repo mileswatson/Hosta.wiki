@@ -1,5 +1,3 @@
-# Documentation 📃
-
 This sections explains the inner workings of the project.
 
 ### Contents
