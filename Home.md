@@ -1,1 +1,1 @@
-### [Whitepaper 📃](Whitepaper%20%F0%9F%93%83)
+### [Whitepaper 📃](3.-Whitepaper-📃)
