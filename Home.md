@@ -4,7 +4,7 @@
 
 
 <h3 align="center">
-  <img alt="Hosta" src="img/project-banner.png" width=500px />
+  <img alt="Hosta" src="https://github.com/mileswatson/hosta/tree/master/img/project-banner.png" width=500px />
 </h3>
 
 <h3 align="center">
