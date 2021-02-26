@@ -1,3 +1,3 @@
-### [Run 🏃](1.-Run-🏃)
-### [Build & Test 🔧](2.-Build-&-Test-🔧)
-### [Whitepaper 📃](3.-Whitepaper-📃)
+### [1. Run 🏃](1.-Run-🏃)
+### [2. Build & Test 🔧](2.-Build-&-Test-🔧)
+### [3. Whitepaper 📃](3.-Whitepaper-📃)
