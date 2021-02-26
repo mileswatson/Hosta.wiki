@@ -40,10 +40,6 @@
 
 <h1></h1>
 
-### [1. Run 🏃](1.-Run-🏃)
-### [2. Build & Test 🔧](2.-Build-&-Test-🔧)
-### [3. Whitepaper 📃](3.-Whitepaper-📃)
-
 ### What's the problem?
 
 Modern social media platforms rely on *personalised advertising*. They are designed with two purposes:
