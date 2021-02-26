@@ -1,3 +1,3 @@
 ## Welcome to the Hosta Wiki!
 
-### [Documentation 📃](https://github.com/mileswatson/Hosta/wiki/Documentation 📃)
+### [Documentation 📃](Documentation%20%F0%9F%93%83)
