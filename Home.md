@@ -1,8 +1,3 @@
-### [1. Run 🏃](1.-Run-🏃)
-### [2. Build & Test 🔧](2.-Build-&-Test-🔧)
-### [3. Whitepaper 📃](3.-Whitepaper-📃)
-
-
 <h3 align="center">
   <img alt="Hosta" src="https://github.com/mileswatson/hosta/blob/master/img/project-banner.png" width=500px />
 </h3>
@@ -44,6 +39,10 @@
 </h3>
 
 <h1></h1>
+
+### [1. Run 🏃](1.-Run-🏃)
+### [2. Build & Test 🔧](2.-Build-&-Test-🔧)
+### [3. Whitepaper 📃](3.-Whitepaper-📃)
 
 ### What's the problem?
 
